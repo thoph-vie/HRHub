@@ -1,0 +1,20 @@
+# Local runtime secrets/data; never commit these
+admin-config.json
+regional.sqlite
+regional.sqlite-*
+server-data/
+
+# Dependencies/build output
+node_modules/
+coverage/
+*.log
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
